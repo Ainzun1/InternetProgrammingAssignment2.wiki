@@ -21,7 +21,9 @@ i was able to get use the form from the keyword php, copy it and then modify it 
 i had to create new values and add inputs. and then print out a list of the new_users table. 
 
 
-
+### then had to create an input form to add users to the table in the database server. 
+i did this on another page to keep the code clean. 
+i used w3schools to find the code to insert the information. and assign the values to output. 
 
 
 
